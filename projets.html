@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projets sélectionnés — Anthony Sniatecki">
+  <title>Projets — Anthony Sniatecki</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="logo" href="index.html">Anthony Sniatecki</a>
+      <nav class="nav-main" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="parcours.html">Parcours</a>
+        <a href="projets.html" aria-current="page">Projets</a>
+        <a href="contact.html">Contact</a>
+        <span class="lang-switch" aria-label="Langue">
+          <a href="projets.html" class="is-active" hreflang="fr">FR</a>
+          <a href="../en/projects.html" hreflang="en">EN</a>
+        </span>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Thème">
+          <svg class="icon-sun" hidden xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <header class="hero" style="margin-bottom: 40px;">
+      <p class="hero__eyebrow">Sélection</p>
+      <h1>Projets</h1>
+      <p class="hero__lead">
+        Exemples tirés de missions réelles : prospection, CRM, études de marché et industrialisation du pipe commercial.
+        Vous pouvez ajouter des captures dans <code style="font-size:0.9em;">assets/img/</code> si besoin.
+      </p>
+    </header>
+
+    <div class="card-grid">
+      <article class="card">
+        <h3>Campagnes B2B &amp; CRM santé</h3>
+        <p class="card__meta">Kura Santé · Santé digitale</p>
+        <p>
+          Coordination de projets innovants et lancement de campagnes de prospection B2B avec des taux d’ouverture
+          supérieurs à 50&nbsp;%. Qualification et suivi de plus de 60 leads dans Salesforce.
+        </p>
+        <div class="card__tags">
+          <span class="tag">Salesforce</span>
+          <span class="tag">B2B</span>
+          <span class="tag">Innovation</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Portefeuille clients B2B régional</h3>
+        <p class="card__meta">Kawa Coffee · Gastronomie</p>
+        <p>
+          Développement commercial : prospection de plus de 200 entreprises par semaine et génération de plus de
+          15 rendez-vous qualifiés par mois, avec contribution au positionnement de l’offre B2B.
+        </p>
+        <div class="card__tags">
+          <span class="tag">Prospection</span>
+          <span class="tag">Cycle de vente</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Études de marché &amp; leads industriels</h3>
+        <p class="card__meta">METALSFER · Industrie</p>
+        <p>
+          Trois études de marché France &amp; Benelux, génération de plus de 200 leads B2B qualifiés et ciblage
+          de secteurs industriels (métallurgie, ascenseurs, services industriels).
+        </p>
+        <div class="card__tags">
+          <span class="tag">Lead gen</span>
+          <span class="tag">Marché B2B</span>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <span>© <span id="y"></span> Anthony Sniatecki</span>
+      <a href="mentions.html">Mentions légales</a>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>

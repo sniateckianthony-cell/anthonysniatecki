@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected projects — Anthony Sniatecki">
+  <title>Projects — Anthony Sniatecki</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="logo" href="index.html">Anthony Sniatecki</a>
+      <nav class="nav-main" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="contact.html">Contact</a>
+        <span class="lang-switch" aria-label="Language">
+          <a href="../fr/projets.html" hreflang="fr">FR</a>
+          <a href="projects.html" class="is-active" hreflang="en">EN</a>
+        </span>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Theme">
+          <svg class="icon-sun" hidden xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <header class="hero" style="margin-bottom: 40px;">
+      <p class="hero__eyebrow">Highlights</p>
+      <h1>Projects</h1>
+      <p class="hero__lead">
+        Examples from real assignments: prospecting, CRM, market research, and scaling the commercial pipeline.
+        Add screenshots under <code style="font-size:0.9em;">assets/img/</code> if useful.
+      </p>
+    </header>
+
+    <div class="card-grid">
+      <article class="card">
+        <h3>B2B campaigns &amp; health CRM</h3>
+        <p class="card__meta">Kura Santé · Digital health</p>
+        <p>
+          Coordinated innovation projects and launched B2B prospecting campaigns with open rates above 50%.
+          Qualified and tracked 60+ leads in Salesforce.
+        </p>
+        <div class="card__tags">
+          <span class="tag">Salesforce</span>
+          <span class="tag">B2B</span>
+          <span class="tag">Innovation</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Regional B2B client portfolio</h3>
+        <p class="card__meta">Kawa Coffee · Foodservice</p>
+        <p>
+          Business development: 200+ companies prospected per week and 15+ qualified meetings per month,
+          with a contribution to B2B offer positioning.
+        </p>
+        <div class="card__tags">
+          <span class="tag">Prospecting</span>
+          <span class="tag">Sales cycle</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Market studies &amp; industrial leads</h3>
+        <p class="card__meta">METALSFER · Industry</p>
+        <p>
+          Three market studies for France &amp; Benelux, 200+ qualified B2B leads, and targeting of industrial
+          verticals (metallurgy, elevators, industrial services).
+        </p>
+        <div class="card__tags">
+          <span class="tag">Lead gen</span>
+          <span class="tag">B2B markets</span>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <span>© <span id="y"></span> Anthony Sniatecki</span>
+      <a href="legal.html">Legal notice</a>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>

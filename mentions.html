@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mentions légales — Anthony Sniatecki">
+  <title>Mentions légales — Anthony Sniatecki</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="logo" href="index.html">Anthony Sniatecki</a>
+      <nav class="nav-main" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="parcours.html">Parcours</a>
+        <a href="projets.html">Projets</a>
+        <a href="contact.html">Contact</a>
+        <span class="lang-switch" aria-label="Langue">
+          <a href="mentions.html" class="is-active" hreflang="fr">FR</a>
+          <a href="../en/legal.html" hreflang="en">EN</a>
+        </span>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Thème">
+          <svg class="icon-sun" hidden xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <header class="hero" style="margin-bottom: 32px;">
+      <p class="hero__eyebrow">Transparence</p>
+      <h1>Mentions légales</h1>
+      <p class="hero__lead">Informations relatives à l’éditeur du site ; hébergement à compléter après mise en ligne.</p>
+    </header>
+
+    <div class="legal-prose">
+      <h2>Éditeur du site</h2>
+      <p>
+        <strong>Anthony Sniatecki</strong><br>
+        Adresse postale : non publiée sur ce site — communication sur demande à l’adresse ci-dessous.<br>
+        Email : <a href="mailto:sniateckianthony@gmail.com">sniateckianthony@gmail.com</a>
+      </p>
+
+      <h2>Hébergement</h2>
+      <p>
+        Le site étant encore en phase de déploiement, les mentions relatives à l’hébergeur (dénomination sociale,
+        adresse, site web) seront complétées dès validation de la solution retenue (GitHub Pages, Netlify, OVH, etc.),
+        conformément aux obligations françaises.
+      </p>
+
+      <h2>Propriété intellectuelle</h2>
+      <p>
+        L’ensemble des contenus présents sur ce site (textes, visuels, structure) est la propriété d’Anthony Sniatecki,
+        sauf mention contraire. Toute reproduction non autorisée est interdite.
+      </p>
+
+      <h2>Données personnelles &amp; cookies</h2>
+      <p>
+        Ce site statique ne collecte pas de données personnelles par défaut. La page d’accueil renvoie vers une vidéo de pitch
+        hébergée sur Google Notebook LM ; l’ouverture de ce lien peut impliquer des services Google, des traceurs et une
+        authentification, selon les conditions de Google. En cas d’ajout de formulaire, statistiques ou autres contenus tiers,
+        mettez à jour cette section et mettez en place le consentement cookies si nécessaire (CNIL).
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <span>© <span id="y"></span> Anthony Sniatecki</span>
+      <a href="mentions.html">Mentions légales</a>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
